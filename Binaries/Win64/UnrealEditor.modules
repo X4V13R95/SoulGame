@@ -1,0 +1,12 @@
+{
+	"BuildId": "43139311",
+	"Modules": 
+	{
+		"EditorInputOverrides": "UnrealEditor-EditorInputOverrides.dll",
+		"LoadingScreen": "UnrealEditor-LoadingScreen.dll",
+		"PlacementEditor": "UnrealEditor-PlacementEditor.dll",
+		"SoulGame": "UnrealEditor-SoulGame.dll",
+		"SplashScreen": "UnrealEditor-SplashScreen.dll",
+		"TimedSubtitles": "UnrealEditor-TimedSubtitles.dll"
+	}
+}

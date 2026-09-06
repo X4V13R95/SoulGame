@@ -1,0 +1,12 @@
+﻿#pragma once
+#include "NativeGameplayTags.h"
+
+UE_DECLARE_GAMEPLAY_TAG_EXTERN(UI_Action_ToggleMenu)
+UE_DECLARE_GAMEPLAY_TAG_EXTERN(UI_Action_ToggleTutorial)
+UE_DECLARE_GAMEPLAY_TAG_EXTERN(UI_Stack)
+UE_DECLARE_GAMEPLAY_TAG_EXTERN(SoulGame_Abilities_PickItem);
+UE_DECLARE_GAMEPLAY_TAG_EXTERN(SoulGame_Attributes_MaxPerception);
+UE_DECLARE_GAMEPLAY_TAG_EXTERN(SoulGame_Attributes_Perception);
+UE_DECLARE_GAMEPLAY_TAG_EXTERN(SoulGame_Attributes_MaxResistance);
+UE_DECLARE_GAMEPLAY_TAG_EXTERN(SoulGame_Attributes_Resistance);
+UE_DECLARE_GAMEPLAY_TAG_EXTERN(SoulGame_SetByCaller_TimeInAir);
